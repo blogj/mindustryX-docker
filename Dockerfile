@@ -1,8 +1,9 @@
 FROM eclipse-temurin:21
-ENV MINDUSTRY_VERSION v160.8
-RUN mkdir /app
-RUN mkdir /data
-ADD https://github.com/Anuken/Mindustry/releases/download/${MINDUSTRY_VERSION}/server-release.jar /app
+ENV MINDUSTRY_VERSION=2026.10.X38
+
+RUN mkdir -p /app /data
+ADD https://github.com/TinyLake/MindustryX/releases/download/v${MINDUSTRY_VERSION}/server-${MINDUSTRY_VERSION}.jar /app/server-release.jar
+
 EXPOSE 6567/tcp 6567/udp
 VOLUME [ "/data" ]
 WORKDIR /data

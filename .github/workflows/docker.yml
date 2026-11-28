@@ -4,7 +4,7 @@ on:
   push:
     tags:
       - latest
-      - v*.*
+      - v*
 
 jobs:
   docker:
@@ -27,4 +27,4 @@ jobs:
         uses: docker/build-push-action@v5
         with:
           push: true
-          tags: kagurazakanyaa/mindustry:${{ env.RELEASE_VERSION }}
+          tags: blogj/mindustryx:${{ env.RELEASE_VERSION }}
