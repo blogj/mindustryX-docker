@@ -1,7 +1,7 @@
 services:
   server:
-    build: .
-    image: kagurazakanyaa/mindustry:latest
+    container_name: mindustry-server
+    image: blogj/mindustryx:latest
     tty: true
     stdin_open: true
     network_mode: bridge
